@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "newProjectRoot": "projects",
+  "cli": {
+    "packageManager": "pnpm",
+    "analytics": false
+  },
+  "projects": {
+    "mfe2": {
+      "projectType": "application",
+      "root": "projects/mfe2",
+      "sourceRoot": "projects/mfe2/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-architects/native-federation:build",
+          "options": {
+            "tsConfig": "projects/mfe2/tsconfig.federation.json",
+            "target": "mfe2:esbuild:production"
+          }
+        },
+        "serve": {
+          "builder": "@angular-architects/native-federation:build",
+          "options": {
+            "target": "mfe2:serve-original:development",
+            "tsConfig": "projects/mfe2/tsconfig.federation.json",
+            "rebuildDelay": 500,
+            "dev": true,
+            "port": 0
+          }
+        },
+        "esbuild": {
+          "builder": "@angular/build:application",
+          "options": {
+            "outputPath": "dist/mfe2",
+            "index": "projects/mfe2/src/index.html",
+            "browser": "projects/mfe2/src/main.ts",
+            "polyfills": [
+              "es-module-shims"
+            ],
+            "tsConfig": "projects/mfe2/tsconfig.app.json"
+          },
+          "configurations": {
+            "production": {
+              "outputHashing": "all"
+            },
+            "development": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve-original": {
+          "builder": "@angular/build:dev-server",
+          "configurations": {
+            "development": {
+              "buildTarget": "mfe2:esbuild:development"
+            }
+          },
+          "defaultConfiguration": "development",
+          "options": {
+            "port": 4202
+          }
+        }
+      }
+    }
+  }
+}
