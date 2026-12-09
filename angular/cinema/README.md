@@ -47,12 +47,12 @@ Ports start at 4300 so the demo runs next to the other examples here
 
 | # | Repo | Port | Angular | Federation name | Subdomain type | Exposes | The one tiny thing | Pattern it demonstrates |
 |---|---|---|---|---|---|---|---|---|
-| 0 | `shell` | 4300 | 22 | `@cinema/shell` | (app, not a subdomain) | none | Layout, router, manifest, bus, remote switcher, event log | The host: discovery, routing, intent resolution, the header slot, **defines every declared fragment** |
-| 1 | `programme` | 4301 | 22 | `@cinema/programme` | supporting | page `mfe-programme-list` | Lists this week's screenings: day and time | Landing page. **A page assembled from other teams' fragments** |
+| 0 | `shell` | 4300 | 22.3 | `@cinema/shell` | (app, not a subdomain) | none | Layout, router, manifest, bus, remote switcher, event log | The host: discovery, routing, intent resolution, the header slot, **defines every declared fragment** |
+| 1 | `programme` | 4301 | 22.3 | `@cinema/programme` | supporting | page `mfe-programme-list` | Lists this week's screenings: day and time | Landing page. **A page assembled from other teams' fragments** |
 | 2 | `film` | 4302 | 21 | `@cinema/film` | generic | page `mfe-film-detail`, fragment `mfe-film-card` | Poster, title, synopsis, runtime, age label | **Route params in** (`routeParams`), and an **embedded fragment** with an id attribute |
-| 3 | `seating` | 4303 | 22 | `@cinema/seating` | **core** | page `mfe-seating-plan` | 5×8 seat grid, toggle seats; embeds booking's summary | **Sharing state over the bus** (`seating:hold`) with another team's fragment on the same page |
-| 4 | `booking` | 4304 | 22 | `@cinema/booking` | **core** | page `mfe-booking-checkout`, fragments `mfe-booking-start`, `mfe-booking-summary` | "Book · €12 per seat" on each card; the summary prices the hold beside the seat plan; the checkout shows the hold and a booking ref on "Confirm" | **The team that owns the conversion owns the call to action**, **the URL is the contract** for the handoff to checkout, and **publishing a domain event** (`booking:confirmed`) |
-| 5 | `loyalty` | 4305 | 22 | `@cinema/loyalty` | supporting | page `mfe-loyalty-points`, fragment `mfe-loyalty-badge` | +10 points per ticket. The badge shows the total | **Consuming an event**, a **fragment in the shell**, and **state inside one remote** (badge and page share one store) |
+| 3 | `seating` | 4303 | 22.3 | `@cinema/seating` | **core** | page `mfe-seating-plan` | 5×8 seat grid, toggle seats; embeds booking's summary | **Sharing state over the bus** (`seating:hold`) with another team's fragment on the same page |
+| 4 | `booking` | 4304 | 22.2 | `@cinema/booking` | **core** | page `mfe-booking-checkout`, fragments `mfe-booking-start`, `mfe-booking-summary` | "Book · €12 per seat" on each card; the summary prices the hold beside the seat plan; the checkout shows the hold and a booking ref on "Confirm" | **The team that owns the conversion owns the call to action**, **the URL is the contract** for the handoff to checkout, and **publishing a domain event** (`booking:confirmed`) |
+| 5 | `loyalty` | 4305 | 22.2 | `@cinema/loyalty` | supporting | page `mfe-loyalty-points`, fragment `mfe-loyalty-badge` | +10 points per ticket. The badge shows the total | **Consuming an event**, a **fragment in the shell**, and **state inside one remote** (badge and page share one store) |
 | 6 | `account` | 4307 | 21 | `@cinema/account` | generic | page `mfe-account-profile` | Mock profile | **The minimal remote** (template to copy) and the **remote-down / redeploy walkthrough** |
 
 Port 4306 is retired: it belonged to the removed notifications remote
@@ -109,13 +109,16 @@ Each repo folder is meant to look like a real repo of its own:
 
 ## The version rule
 
-Every repo declares its major's `~` ranges, by convention only. Five repos
-run Angular 22 and two (film, account) run Angular 21 on purpose: the
-shell's Angular 22 serves the default scope, and the two Angular 21 remotes
-share one Angular 21 through the `ng21` share scope. The ranges and what happens on
-drift are in
+Every repo declares its version line's `~` ranges, by convention only. The
+spread is on purpose: shell, programme and seating run Angular 22.3 (core
+4.13), booking and loyalty run Angular 22.2 (core 4.10), and film and account
+run Angular 21.2. The shell's Angular 22.3 serves the default scope, booking
+and loyalty each load their own Angular 22.2, and the two Angular 21 remotes
+share one Angular 21 through the `ng21` share scope. Remotes on different
+minors and core versions (`./`-relative import maps or not) work together at
+runtime. The ranges and what happens on drift are in
 [ADR-08](docs/decisions.md#adr-08-versions-are-aligned-by-convention).
-Upgrading Angular means a pull request in every repo of that major, and
+Upgrading Angular means a pull request in every repo of that line, and
 that is the honest cost of a polyrepo.
 
 ## How to run
