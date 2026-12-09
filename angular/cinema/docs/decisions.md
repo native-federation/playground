@@ -155,26 +155,28 @@ commands; a page's fragment may read retained state.
 ## ADR-08: Versions are aligned by convention
 
 - **Decision.** One rule: every range uses `~`, never `^`, and every repo
-  declares its major's ranges exactly. There are two majors on purpose.
-  - **Angular 22**: shell, programme, seating, booking, loyalty (the
-    tractor store's ranges).
+  declares its version line's ranges exactly. There are three lines on purpose.
+  - **Angular 22.3**: shell, programme, seating (the tractor store's ranges).
+  - **Angular 22.2**: booking and loyalty. They lag one minor behind, so
+    remotes on different minors and core versions (4.13 with `./`-relative
+    import maps, 4.10 without) run together.
   - **Angular 21**: film and account. The generic, "bought-in" subdomains
     lag one major behind.
 
-  | Package | Angular 22 repos | Angular 21 repos |
-  |---|---|---|
-  | `@angular/*` | `~22.2.0` | `~21.2.24` |
-  | `@angular/material`, `@angular/cdk` (own patch numbers) | `~22.2.0` | `~21.2.0` |
-  | `rxjs` | `~7.8.0` | `~7.8.0` |
-  | Federation builder | `@angular-architects/native-federation` `~22.2.4` | `@angular-architects/native-federation-v4` `~21.2.17` |
-  | `@softarc/native-federation` | `~4.9.0` | (comes with the builder) |
-  | `@softarc/native-federation-orchestrator` | `~4.9.0` | `~4.9.0` |
-  | `typescript` | `~6.0.0` | `~5.9.0` |
+  | Package | Angular 22.3 repos | Angular 22.2 repos | Angular 21 repos |
+  |---|---|---|---|
+  | `@angular/*` | `~22.3.0` | `~22.2.0` | `~21.2.27` |
+  | `@angular/material`, `@angular/cdk` (own patch numbers) | `~22.3.0` | `~22.2.0` | `~21.2.0` |
+  | `rxjs` | `~7.8.0` | `~7.8.0` | `~7.8.0` |
+  | Federation builder | `@angular-architects/native-federation` `~22.3.1` | `@angular-architects/native-federation` `~22.2.5` | `@angular-architects/native-federation-v4` `~21.2.20` |
+  | `@softarc/native-federation` | `~4.13.0` | `~4.10.0` | (comes with the builder) |
+  | `@softarc/native-federation-orchestrator` | `~4.11.0` | `~4.11.0` | `~4.11.0` |
+  | `typescript` | `~6.0.0` | `~6.0.0` | `~5.9.0` |
 
   The orchestrator is in every repo (`initFederation` in `main.ts`). The
   bus, [`@softarc/native-federation-communication`](https://github.com/native-federation/communication), is a runtime
-  dependency of every repo except programme and account, pinned to `4.0.0-next.2` while
-  it is a prerelease, and skipped with a regex (the package and its subpaths) in `federation.config.mjs`: each
+  dependency of every repo except programme and account, on `~4.0.0`, and
+  skipped with a regex (the package and its subpaths) in `federation.config.mjs`: each
   repo bundles its own copy, so its version never has to align across
   repos (architecture.md § Shared dependencies and versions).
 
@@ -189,8 +191,14 @@ commands; a page's fragment may read retained state.
 - **Verified behaviour (orchestrator 4.9.0, default config).** The shell
   passes `hostRemoteEntry`, so its versions are marked as the host's and
   are preferred.
-  - Patch drift is harmless: every `~22.2` range accepts the shell's
+  - Patch drift is harmless: every `~22.3` range accepts the shell's
     version.
+  - The Angular 22.2 remotes are islanded (orchestrator 4.11): their
+    `~22.2` ranges reject the shell's 22.3, so booking and loyalty each get
+    their own Angular 22.2, scoped to their own origin (:4304, :4305; the two
+    are not shared with each other). This is **intended**, like the
+    Angular 21 scope below. The booking flow, booking's fragments on
+    programme's cards and the loyalty badge all work.
   - The Angular 21 remotes share their own Angular 21 through the
     `ng21` share scope: one second copy for all of them, loaded
     without warnings. This is **intended**: it shows what a lagging team
@@ -211,15 +219,16 @@ commands; a page's fragment may read retained state.
     `@angular-devkit/build-angular` (webpack), so the Angular 21 repos
     install it and a second esbuild. That is not a mistake in the repo, so
     it is not overridden.
-  - Unplanned minor or major drift in the default scope is loud: a remote
-    whose strict range rejects the shell's version logs a warning and loads
-    its own copy of Angular. (With the orchestrator's
-    `strictExternalCompatibility` option it would throw instead.)
+  - Minor or major drift in the default scope is silent with orchestrator
+    4.11: a remote whose strict range rejects the shell's version loads its
+    own copy of Angular without a console warning (booking and loyalty show
+    this). With the orchestrator's `strictExternalCompatibility` option it
+    would throw instead.
 - **Why.** A README line is cheaper than syncpack or Renovate groups. Two
-  majors make the drift visible instead of hypothetical.
+  majors and two minors make the drift visible instead of hypothetical.
 - **Cost.** An Angular upgrade means a pull request in every repo of that
-  major, and the Angular 21 repos pay for one shared Angular 21 at
-  runtime.
+  line, the Angular 21 repos pay for one shared Angular 21 at runtime, and
+  booking and loyalty each pay for their own Angular 22.2.
 
 ## ADR-09: Test your own side, plus one runtime smoke
 

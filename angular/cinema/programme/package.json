@@ -22,13 +22,13 @@
     "tslib": "~2.9.0"
   },
   "devDependencies": {
-    "@angular-architects/native-federation": "~22.3.0",
+    "@angular-architects/native-federation": "~22.3.1",
     "@angular/build": "~22.3.0",
     "@angular/cli": "~22.3.0",
     "@angular/compiler-cli": "~22.3.0",
     "@angular/elements": "~22.3.0",
-    "@softarc/native-federation": "~4.11.0",
-    "@softarc/native-federation-orchestrator": "~4.10.0",
+    "@softarc/native-federation": "~4.13.0",
+    "@softarc/native-federation-orchestrator": "~4.11.0",
     "jsdom": "~28.1.0",
     "typescript": "~6.0.0",
     "vitest": "~4.1.0"
