@@ -163,18 +163,18 @@ commands; a page's fragment may read retained state.
 
   | Package | Angular 22 repos | Angular 21 repos |
   |---|---|---|
-  | `@angular/*` | `~22.2.0` | `~21.2.24` |
-  | `@angular/material`, `@angular/cdk` (own patch numbers) | `~22.2.0` | `~21.2.0` |
+  | `@angular/*` | `~22.3.0` | `~21.2.27` |
+  | `@angular/material`, `@angular/cdk` (own patch numbers) | `~22.3.0` | `~21.2.0` |
   | `rxjs` | `~7.8.0` | `~7.8.0` |
-  | Federation builder | `@angular-architects/native-federation` `~22.2.4` | `@angular-architects/native-federation-v4` `~21.2.17` |
-  | `@softarc/native-federation` | `~4.9.0` | (comes with the builder) |
-  | `@softarc/native-federation-orchestrator` | `~4.9.0` | `~4.9.0` |
+  | Federation builder | `@angular-architects/native-federation` `~22.3.1` | `@angular-architects/native-federation-v4` `~21.2.20` |
+  | `@softarc/native-federation` | `~4.13.0` | (comes with the builder) |
+  | `@softarc/native-federation-orchestrator` | `~4.11.0` | `~4.11.0` |
   | `typescript` | `~6.0.0` | `~5.9.0` |
 
   The orchestrator is in every repo (`initFederation` in `main.ts`). The
   bus, [`@softarc/native-federation-communication`](https://github.com/native-federation/communication), is a runtime
-  dependency of every repo except programme and account, pinned to `4.0.0-next.2` while
-  it is a prerelease, and skipped with a regex (the package and its subpaths) in `federation.config.mjs`: each
+  dependency of every repo except programme and account, on `~4.0.0`, and
+  skipped with a regex (the package and its subpaths) in `federation.config.mjs`: each
   repo bundles its own copy, so its version never has to align across
   repos (architecture.md § Shared dependencies and versions).
 
