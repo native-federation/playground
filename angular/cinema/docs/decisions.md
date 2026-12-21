@@ -168,9 +168,9 @@ commands; a page's fragment may read retained state.
   | `@angular/*` | `~22.3.0` | `~22.2.0` | `~21.2.27` |
   | `@angular/material`, `@angular/cdk` (own patch numbers) | `~22.3.0` | `~22.2.0` | `~21.2.0` |
   | `rxjs` | `~7.8.0` | `~7.8.0` | `~7.8.0` |
-  | Federation builder | `@angular-architects/native-federation` `~22.3.1` | `@angular-architects/native-federation` `~22.2.5` | `@angular-architects/native-federation-v4` `~21.2.20` |
+  | Federation builder | `@angular-architects/native-federation` `~22.3.2` | `@angular-architects/native-federation` `~22.2.5` | `@angular-architects/native-federation-v4` `~21.2.21` |
   | `@softarc/native-federation` | `~4.13.0` | `~4.10.0` | (comes with the builder) |
-  | `@softarc/native-federation-orchestrator` | `~4.11.0` | `~4.11.0` | `~4.11.0` |
+  | `@softarc/native-federation-orchestrator` | `~4.12.0` | `~4.12.0` | `~4.12.0` |
   | `typescript` | `~6.0.0` | `~6.0.0` | `~5.9.0` |
 
   The orchestrator is in every repo (`initFederation` in `main.ts`). The
