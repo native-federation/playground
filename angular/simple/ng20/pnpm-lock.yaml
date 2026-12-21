@@ -47,7 +47,7 @@ importers:
     devDependencies:
       '@angular-architects/native-federation-v4':
         specifier: ~20.4.3
-        version: 20.4.3(26f22d5a19bee57f69ab5ceb388f6081)
+        version: 20.4.3(b89a6a2623881bbe02ae24a48126380f)
       '@angular-devkit/build-angular':
         specifier: ^20.3.43
         version: 20.3.43(@angular/compiler-cli@20.3.36(@angular/compiler@20.3.36)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@20.3.36)(@angular/core@20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.2))(@angular/platform-browser@20.3.36(@angular/animations@20.3.36(@angular/core@20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.2)))(@angular/common@20.3.36(@angular/core@20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.2)))(@types/node@26.6.11)(chokidar@4.0.3)(debug@4.4.3(supports-color@8.1.1))(jiti@1.21.7)(karma@6.4.4(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
@@ -61,11 +61,11 @@ importers:
         specifier: ^20.3.36
         version: 20.3.36(@angular/compiler@20.3.36)(supports-color@8.1.1)(typescript@5.9.3)
       '@softarc/native-federation':
-        specifier: ~4.13.0
-        version: 4.13.0
+        specifier: ~4.14.0
+        version: 4.14.0
       '@softarc/native-federation-orchestrator':
-        specifier: ~4.11.0
-        version: 4.11.0(@softarc/native-federation@4.13.0)
+        specifier: ~4.12.0
+        version: 4.12.0(@softarc/native-federation@4.14.0)
       '@types/jasmine':
         specifier: ~5.1.0
         version: 5.1.15
@@ -2072,8 +2072,8 @@ packages:
   '@socket.io/component-emitter@3.1.2':
     resolution: {integrity: sha512-9BCxFwvbGg/RsZK9tjXd8s4UcwR0MWeFQ1XEKIQVVvAGJyINdrqKMcTRyLoK8Rse1GjzLV9cwjWV1olXRWEXVA==}
 
-  '@softarc/native-federation-orchestrator@4.11.0':
-    resolution: {integrity: sha512-y6YMOHLe0px8SH7jzp5Bb5lT/UkucDz0ochBs3PExxMQLv6UvqIZZoKaTUmcEPq3Jati7STjgz+etv0AfnKsUw==}
+  '@softarc/native-federation-orchestrator@4.12.0':
+    resolution: {integrity: sha512-S05mrrPvWRKXH98KmIMi18mgKAd3zSg6C42A6lwqyJsmIgO0YBNlTuxnVmxNelU5tcobV4cPCRi1yxO0qTDEcQ==}
     engines: {node: '>=20.6.0'}
     peerDependencies:
       '@softarc/native-federation': ^4.10.0
@@ -2081,8 +2081,8 @@ packages:
       '@softarc/native-federation':
         optional: true
 
-  '@softarc/native-federation@4.13.0':
-    resolution: {integrity: sha512-nndeNXQDJD9B11il2bBNO3ph68KLmoqOk207e1zLwiJ5pp26kYj85kwCT5VcIASeEEbZRn/JKsDKynAYiViuAQ==}
+  '@softarc/native-federation@4.14.0':
+    resolution: {integrity: sha512-HnxnUfoGdl531CTj+7cQx9Rm/REiOANO70r2iiyRq+WFpCUlk1Y9tf2GsMGBasyHmRWDoWnltX25D6NITxDxGw==}
 
   '@tufjs/canonical-json@2.0.0':
     resolution: {integrity: sha512-yVtV8zsdo8qFHe+/3kw81dSLyF7D576A5cCFCi4X7B39tWT7SekaEFUnvnWJHz+9qO7qJTah1JbrDjWKqFtdWA==}
@@ -4876,7 +4876,7 @@ snapshots:
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
 
-  '@angular-architects/native-federation-v4@20.4.3(26f22d5a19bee57f69ab5ceb388f6081)':
+  '@angular-architects/native-federation-v4@20.4.3(b89a6a2623881bbe02ae24a48126380f)':
     dependencies:
       '@angular-devkit/architect': 0.2003.43(chokidar@4.0.3)
       '@angular-devkit/build-angular': 20.3.43(@angular/compiler-cli@20.3.36(@angular/compiler@20.3.36)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@20.3.36)(@angular/core@20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.2))(@angular/platform-browser@20.3.36(@angular/animations@20.3.36(@angular/core@20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.2)))(@angular/common@20.3.36(@angular/core@20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.2)))(@types/node@26.6.11)(chokidar@4.0.3)(debug@4.4.3(supports-color@8.1.1))(jiti@1.21.7)(karma@6.4.4(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(supports-color@8.1.1)(typescript@5.9.3)
@@ -4884,8 +4884,8 @@ snapshots:
       '@angular-devkit/schematics': 20.3.43(chokidar@4.0.3)
       '@angular/build': 20.3.43(@angular/compiler-cli@20.3.36(@angular/compiler@20.3.36)(supports-color@8.1.1)(typescript@5.9.3))(@angular/compiler@20.3.36)(@angular/core@20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.2))(@angular/platform-browser@20.3.36(@angular/animations@20.3.36(@angular/core@20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.2)))(@angular/common@20.3.36(@angular/core@20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@20.3.36(@angular/compiler@20.3.36)(rxjs@7.8.2)))(@types/node@26.6.11)(chokidar@4.0.3)(jiti@1.21.7)(karma@6.4.4(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1))(less@4.9.0(supports-color@8.1.1))(postcss@8.5.23)(supports-color@8.1.1)(terser@5.43.1)(tslib@2.9.1)(typescript@5.9.3)
       '@chialab/esbuild-plugin-commonjs': 0.19.1
-      '@softarc/native-federation': 4.13.0
-      '@softarc/native-federation-orchestrator': 4.11.0(@softarc/native-federation@4.13.0)
+      '@softarc/native-federation': 4.14.0
+      '@softarc/native-federation-orchestrator': 4.12.0(@softarc/native-federation@4.14.0)
     transitivePeerDependencies:
       - chokidar
 
@@ -6900,13 +6900,13 @@ snapshots:
 
   '@socket.io/component-emitter@3.1.2': {}
 
-  '@softarc/native-federation-orchestrator@4.11.0(@softarc/native-federation@4.13.0)':
+  '@softarc/native-federation-orchestrator@4.12.0(@softarc/native-federation@4.14.0)':
     dependencies:
       semver: 7.8.6
     optionalDependencies:
-      '@softarc/native-federation': 4.13.0
+      '@softarc/native-federation': 4.14.0
 
-  '@softarc/native-federation@4.13.0':
+  '@softarc/native-federation@4.14.0':
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
       '@sheriff-arch/sheriff-core': 0.21.1(typescript@5.9.3)
