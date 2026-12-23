@@ -47,8 +47,8 @@ importers:
         version: 2.9.1
     devDependencies:
       '@angular-architects/native-federation':
-        specifier: ~22.3.1
-        version: 22.3.1(@angular/build@22.3.0(@angular/compiler-cli@22.3.2(@angular/compiler@22.3.2)(typescript@6.0.3))(@angular/compiler@22.3.2)(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2))(@angular/platform-browser@22.3.2(@angular/common@22.3.2(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2)))(postcss@8.5.34)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@4.1.12(jsdom@28.1.0(supports-color@8.1.1))(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2))))(chokidar@6.0.0)
+        specifier: ~22.3.3
+        version: 22.3.3(@angular/build@22.3.0(@angular/compiler-cli@22.3.2(@angular/compiler@22.3.2)(typescript@6.0.3))(@angular/compiler@22.3.2)(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2))(@angular/platform-browser@22.3.2(@angular/common@22.3.2(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2)))(postcss@8.5.34)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@4.1.12(jsdom@28.1.0(supports-color@8.1.1))(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2))))(chokidar@6.0.0)
       '@angular/build':
         specifier: ~22.3.0
         version: 22.3.0(@angular/compiler-cli@22.3.2(@angular/compiler@22.3.2)(typescript@6.0.3))(@angular/compiler@22.3.2)(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2))(@angular/platform-browser@22.3.2(@angular/common@22.3.2(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2)))(postcss@8.5.34)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@4.1.12(jsdom@28.1.0(supports-color@8.1.1))(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2)))
@@ -59,11 +59,11 @@ importers:
         specifier: ~22.3.0
         version: 22.3.2(@angular/compiler@22.3.2)(typescript@6.0.3)
       '@softarc/native-federation':
-        specifier: ~4.13.0
-        version: 4.13.0
+        specifier: ~4.14.0
+        version: 4.14.0
       '@softarc/native-federation-orchestrator':
-        specifier: ~4.11.0
-        version: 4.11.0(@softarc/native-federation@4.13.0)
+        specifier: ~4.12.0
+        version: 4.12.0(@softarc/native-federation@4.14.0)
       concurrently:
         specifier: ^9.2.0
         version: 9.2.5
@@ -89,8 +89,8 @@ packages:
     resolution: {integrity: sha512-30iZtAPgz+LTIYoeivqYo853f02jBYSd5uGnGpkFV0M3xOt9aN73erkgYAmZU43x4VfqcnLxW9Kpg3R5LC4YYw==}
     engines: {node: '>=6.0.0'}
 
-  '@angular-architects/native-federation@22.3.1':
-    resolution: {integrity: sha512-/7jf4IWNlzf5VGbrH0Kw4aHRf0jqjT+cQ34fz4FiUnX8EvWl3Z7nfKtpkdx37o/tw/oTbnGLfmyDFmSBblnZMA==}
+  '@angular-architects/native-federation@22.3.3':
+    resolution: {integrity: sha512-VaXbdDj1Zf4PJtBgf+A5ojuoks0Y8JsOcS+ZFyLMw/a23n1ovAI+JMpSr8bQp4kGbF9oQaIk48i4qNyR77cJBw==}
     peerDependencies:
       '@angular/build': ~22.3.0
 
@@ -1493,8 +1493,8 @@ packages:
   '@softarc/native-federation-communication@4.0.0':
     resolution: {integrity: sha512-vwdI6vQcrkgZe2HDJxK01ysu/ztcF/KSIAqKy+PanIv8ByQmB/VyyNwDQMwsLNtmuvfhUprvIPQKRrewimHIxg==}
 
-  '@softarc/native-federation-orchestrator@4.11.0':
-    resolution: {integrity: sha512-y6YMOHLe0px8SH7jzp5Bb5lT/UkucDz0ochBs3PExxMQLv6UvqIZZoKaTUmcEPq3Jati7STjgz+etv0AfnKsUw==}
+  '@softarc/native-federation-orchestrator@4.12.0':
+    resolution: {integrity: sha512-S05mrrPvWRKXH98KmIMi18mgKAd3zSg6C42A6lwqyJsmIgO0YBNlTuxnVmxNelU5tcobV4cPCRi1yxO0qTDEcQ==}
     engines: {node: '>=20.6.0'}
     peerDependencies:
       '@softarc/native-federation': ^4.10.0
@@ -1502,8 +1502,8 @@ packages:
       '@softarc/native-federation':
         optional: true
 
-  '@softarc/native-federation@4.13.0':
-    resolution: {integrity: sha512-nndeNXQDJD9B11il2bBNO3ph68KLmoqOk207e1zLwiJ5pp26kYj85kwCT5VcIASeEEbZRn/JKsDKynAYiViuAQ==}
+  '@softarc/native-federation@4.14.0':
+    resolution: {integrity: sha512-HnxnUfoGdl531CTj+7cQx9Rm/REiOANO70r2iiyRq+WFpCUlk1Y9tf2GsMGBasyHmRWDoWnltX25D6NITxDxGw==}
 
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
@@ -1815,6 +1815,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -2911,15 +2912,15 @@ snapshots:
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
 
-  '@angular-architects/native-federation@22.3.1(@angular/build@22.3.0(@angular/compiler-cli@22.3.2(@angular/compiler@22.3.2)(typescript@6.0.3))(@angular/compiler@22.3.2)(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2))(@angular/platform-browser@22.3.2(@angular/common@22.3.2(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2)))(postcss@8.5.34)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@4.1.12(jsdom@28.1.0(supports-color@8.1.1))(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2))))(chokidar@6.0.0)':
+  '@angular-architects/native-federation@22.3.3(@angular/build@22.3.0(@angular/compiler-cli@22.3.2(@angular/compiler@22.3.2)(typescript@6.0.3))(@angular/compiler@22.3.2)(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2))(@angular/platform-browser@22.3.2(@angular/common@22.3.2(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2)))(postcss@8.5.34)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@4.1.12(jsdom@28.1.0(supports-color@8.1.1))(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2))))(chokidar@6.0.0)':
     dependencies:
       '@angular-devkit/architect': 0.2203.0(chokidar@6.0.0)
       '@angular-devkit/core': 22.3.0(chokidar@6.0.0)
       '@angular-devkit/schematics': 22.3.0(chokidar@6.0.0)
       '@angular/build': 22.3.0(@angular/compiler-cli@22.3.2(@angular/compiler@22.3.2)(typescript@6.0.3))(@angular/compiler@22.3.2)(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2))(@angular/platform-browser@22.3.2(@angular/common@22.3.2(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.2(@angular/compiler@22.3.2)(rxjs@7.8.2)))(postcss@8.5.34)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@4.1.12(jsdom@28.1.0(supports-color@8.1.1))(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2)))
       '@chialab/esbuild-plugin-commonjs': 0.19.1
-      '@softarc/native-federation': 4.13.0
-      '@softarc/native-federation-orchestrator': 4.11.0(@softarc/native-federation@4.13.0)
+      '@softarc/native-federation': 4.14.0
+      '@softarc/native-federation-orchestrator': 4.12.0(@softarc/native-federation@4.14.0)
       es-module-shims: 2.8.4
       esbuild: 0.28.2
       jsonc-parser: 3.3.1
@@ -3933,13 +3934,13 @@ snapshots:
 
   '@softarc/native-federation-communication@4.0.0': {}
 
-  '@softarc/native-federation-orchestrator@4.11.0(@softarc/native-federation@4.13.0)':
+  '@softarc/native-federation-orchestrator@4.12.0(@softarc/native-federation@4.14.0)':
     dependencies:
       semver: 7.8.6
     optionalDependencies:
-      '@softarc/native-federation': 4.13.0
+      '@softarc/native-federation': 4.14.0
 
-  '@softarc/native-federation@4.13.0':
+  '@softarc/native-federation@4.14.0':
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
       '@sheriff-arch/sheriff-core': 0.21.1(typescript@6.0.3)
