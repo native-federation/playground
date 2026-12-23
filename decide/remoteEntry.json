@@ -1,0 +1,129 @@
+{
+  "$version": "v4",
+  "name": "@tractor-store/decide",
+  "shared": [
+    {
+      "requiredVersion": "~22.3.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.3.2",
+      "bundle": "browser-angular_common",
+      "packageName": "@angular/common",
+      "entries": {
+        "@angular/common": "_angular_common.iC6BM0tqhi.js",
+        "@angular/common/http": "_angular_common_http.ON--IZ49QT.js"
+      }
+    },
+    {
+      "requiredVersion": "~22.3.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.3.2",
+      "bundle": "browser-angular_core",
+      "packageName": "@angular/core",
+      "entries": {
+        "@angular/core": "_angular_core.7qiJfq3ILP.js",
+        "@angular/core/event-dispatch-contract.min.js": "_angular_core_event_dispatch_contract_min_js.r9-MvHU1Mr.js",
+        "@angular/core/primitives/di": "_angular_core_primitives_di.73Ov4Y-ikd.js",
+        "@angular/core/primitives/event-dispatch": "_angular_core_primitives_event_dispatch.WU0ZPSOsUF.js",
+        "@angular/core/primitives/signals": "_angular_core_primitives_signals.dEhhzBK62Y.js",
+        "@angular/core/rxjs-interop": "_angular_core_rxjs_interop.1CK0U9ZVKz.js"
+      }
+    },
+    {
+      "requiredVersion": "~22.3.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.3.2",
+      "bundle": "browser-angular_elements",
+      "packageName": "@angular/elements",
+      "entries": {
+        "@angular/elements": "_angular_elements.Dn_cjUs_LR.js"
+      }
+    },
+    {
+      "requiredVersion": "~22.3.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "22.3.2",
+      "bundle": "browser-angular_platform_browser",
+      "packageName": "@angular/platform-browser",
+      "entries": {
+        "@angular/platform-browser": "_angular_platform_browser.7qwaV6KFL5.js"
+      }
+    },
+    {
+      "requiredVersion": "~7.8.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "7.8.2",
+      "bundle": "browser-rxjs",
+      "packageName": "rxjs",
+      "entries": {
+        "rxjs": "rxjs.joDRaYzmH-.js",
+        "rxjs/operators": "rxjs_operators.COEUE-FlrX.js"
+      }
+    },
+    {
+      "requiredVersion": "^2.3.0",
+      "singleton": true,
+      "strictVersion": true,
+      "version": "2.9.1",
+      "bundle": "browser-tslib",
+      "packageName": "tslib",
+      "entries": {
+        "tslib": "tslib.evxrDaaHv2.js"
+      }
+    }
+  ],
+  "exposes": [
+    {
+      "key": "mfe-product",
+      "outFileName": "mfe-product-Q34QVDL7.js"
+    },
+    {
+      "key": "nav-contribution",
+      "outFileName": "nav-contribution-3JH34OKC.js"
+    }
+  ],
+  "chunks": {
+    "browser-angular_common": [
+      "chunk-XX6YCGI7.js"
+    ],
+    "browser-angular_core": [
+      "chunk-TU3GTLNO.js",
+      "chunk-7BYH32VT.js",
+      "chunk-UTK3TXYK.js",
+      "chunk-DNKUVJCB.js",
+      "chunk-E3KSJ42M.js"
+    ],
+    "browser-rxjs": [
+      "chunk-CQWIQYAC.js"
+    ],
+    "mapping-or-exposed": []
+  },
+  "integrity": {
+    "_angular_common.iC6BM0tqhi.js": "sha384-6MmsUCvBjqnVsGp1e2RbVa3kw84VzuEP65sKlrGpDi10WphNBFZgZES9ZiMFNBtN",
+    "_angular_common_http.ON--IZ49QT.js": "sha384-vScpl+bQap7GiGW/zvxRKRanqG6UI/KQZCx3O1JYsPYhDo+i8QfoXVHujIAqOHyp",
+    "chunk-XX6YCGI7.js": "sha384-oVaLbAuZXrBCwSQ5nPfbps1FmX+icFb6Coe0DHuxMQq5KaGC9+gIRDlxBw4YxqV+",
+    "_angular_core.7qiJfq3ILP.js": "sha384-s+HAMOLLkN1e6NTdPDJtFNvkvGZtdz1dvzRFVrzxsi+cFSAJpDl/EtbjIzHUo+0Q",
+    "_angular_core_event_dispatch_contract_min_js.r9-MvHU1Mr.js": "sha384-CHa53OnUUTf5opTXfRgoziwvlbOXz+Ob3KDHmZSWPYIfzXIgA04hEwsFjOkyD1GJ",
+    "_angular_core_primitives_di.73Ov4Y-ikd.js": "sha384-xObw9fWdRTvP+q0UMPtW5Z9jXLzt/LoqMZPfE6Oc7xnRmJkJAcpPq7VnS/ZFEHLp",
+    "_angular_core_primitives_event_dispatch.WU0ZPSOsUF.js": "sha384-cVMMmGopvOuzpdEI+F2TeUShhwWTXRfQC9queM9+HByYpTD6sKPUlKmwxwkkB2bN",
+    "chunk-TU3GTLNO.js": "sha384-K4uMZkEMTaDEothuQ16Bw+47s3SdBNaovKxBi8dZ99ZZpetFF0MINdUI+aQ7p6hN",
+    "_angular_core_primitives_signals.dEhhzBK62Y.js": "sha384-A/H2Z4iqiNwR3jD9g+skTm8VseX5aIu8Azp7bCeaoQwxO4d0NqrdTo5KmmXxVCk9",
+    "_angular_core_rxjs_interop.1CK0U9ZVKz.js": "sha384-25VgYK9KDn+hGdHyS3u/N7WiYCj4VvM7i1dAHcBzLp8ilqbnNpqrGXaJQPHo8sAM",
+    "chunk-7BYH32VT.js": "sha384-Sl4VxOpYWUR1RHgUYjZJQkxc3yE85HRTB+hSk+F8nEp/pOj6veasDWt/VNwAxCnx",
+    "chunk-UTK3TXYK.js": "sha384-Zb/FgvTUyt4Osqwu6itAMzwq/XwFFAf6hYSnGT+OgjYQtssOw6usg/nZ9CtJC07A",
+    "chunk-DNKUVJCB.js": "sha384-l98fdEJ4TWotXStLG5xGV+Adhth7ojRuUrpJxlA8HuP937SEDxZ+thxR3ezwcwEM",
+    "chunk-E3KSJ42M.js": "sha384-tqufh5PFAJEmwkMlNxBa/RriuJ+jFhf0PPb+pjYxEIf89C1dcVyrJguPoespmge9",
+    "_angular_elements.Dn_cjUs_LR.js": "sha384-PqPrjtU3BIkM278pWcM9goXsnWOpiAfCEm8LlKH+Kb84COycem05VAROHoo9Rwtj",
+    "_angular_platform_browser.7qwaV6KFL5.js": "sha384-bwRyBTISWdJkine+KxA3zUo9th6xPp38z9mse+rg9lhf4cZ1uGj8sO+ZGrluWCtj",
+    "rxjs.joDRaYzmH-.js": "sha384-hFHYyDlQ8zGShWgSoeNe/b6C7IMp+httgHK7iRQZNYLhv/45s5TjFcxSZojg74fS",
+    "rxjs_operators.COEUE-FlrX.js": "sha384-tOJNAi+EBXYrJlsOInwJP2wFiUtUh9MSv0zkSEpd+ikQmpEvSb88zij+KT99QwLG",
+    "chunk-CQWIQYAC.js": "sha384-LKDsuUem10/ALRMcKzxe8PGWvwT9TQre+xJzA/w2zD7fKqBHUHiaNFPblswuds8F",
+    "tslib.evxrDaaHv2.js": "sha384-XoYgR3KGrm/yJV8czRIZdewg396BqxayF2wiInVDnU+cl3bmctIevnV4x46eTdmO",
+    "mfe-product-Q34QVDL7.js": "sha384-Wd3tSWIcC0yo3tyG6mFeZzwENeLXxScJlnkJvaoAbDKns9j2/UFMAQfeyEYY7nwX",
+    "nav-contribution-3JH34OKC.js": "sha384-+2zdxwqzYDtwdvfV9TTerPq9BwGfM8UoNf+zObXjyPDmrQT+MWrsegoZ1QbaLxPV"
+  }
+}
