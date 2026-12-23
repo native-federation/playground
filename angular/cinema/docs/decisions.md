@@ -158,7 +158,7 @@ commands; a page's fragment may read retained state.
   declares its version line's ranges exactly. There are three lines on purpose.
   - **Angular 22.3**: shell, programme, seating (the tractor store's ranges).
   - **Angular 22.2**: booking and loyalty. They lag one minor behind, so
-    remotes on different minors and core versions (4.13 with `./`-relative
+    remotes on different minors and core versions (4.14 with `./`-relative
     import maps, 4.10 without) run together.
   - **Angular 21**: film and account. The generic, "bought-in" subdomains
     lag one major behind.
@@ -168,8 +168,8 @@ commands; a page's fragment may read retained state.
   | `@angular/*` | `~22.3.0` | `~22.2.0` | `~21.2.27` |
   | `@angular/material`, `@angular/cdk` (own patch numbers) | `~22.3.0` | `~22.2.0` | `~21.2.0` |
   | `rxjs` | `~7.8.0` | `~7.8.0` | `~7.8.0` |
-  | Federation builder | `@angular-architects/native-federation` `~22.3.2` | `@angular-architects/native-federation` `~22.2.5` | `@angular-architects/native-federation-v4` `~21.2.21` |
-  | `@softarc/native-federation` | `~4.13.0` | `~4.10.0` | (comes with the builder) |
+  | Federation builder | `@angular-architects/native-federation` `~22.3.3` | `@angular-architects/native-federation` `~22.2.5` | `@angular-architects/native-federation-v4` `~21.2.22` |
+  | `@softarc/native-federation` | `~4.14.0` | `~4.10.0` | (comes with the builder) |
   | `@softarc/native-federation-orchestrator` | `~4.12.0` | `~4.12.0` | `~4.12.0` |
   | `typescript` | `~6.0.0` | `~6.0.0` | `~5.9.0` |
 

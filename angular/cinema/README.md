@@ -111,7 +111,7 @@ Each repo folder is meant to look like a real repo of its own:
 
 Every repo declares its version line's `~` ranges, by convention only. The
 spread is on purpose: shell, programme and seating run Angular 22.3 (core
-4.13), booking and loyalty run Angular 22.2 (core 4.10), and film and account
+4.14), booking and loyalty run Angular 22.2 (core 4.10), and film and account
 run Angular 21.2. The shell's Angular 22.3 serves the default scope, booking
 and loyalty each load their own Angular 22.2, and the two Angular 21 remotes
 share one Angular 21 through the `ng21` share scope. Remotes on different
